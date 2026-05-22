@@ -1,0 +1,28 @@
+# Secrets — never commit
+.env
+.env.local
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+
+# External Upstage cookbook (has its own .git, kept locally as reference)
+cookbook/
+
+# Local-only archive of obsolete iterations (raw bench data, legacy code)
+# README/PROCESS.md summarize the relevant numbers — raw files stay out of repo.
+old/
+
+# Auto-generated benchmark outputs — don't commit. Re-run `kobridge bench` to regenerate.
+results/bench_*
+
+# But DO commit the demo deliverable
+!results/demo_login_ko.md
